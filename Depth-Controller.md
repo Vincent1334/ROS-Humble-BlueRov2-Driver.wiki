@@ -1,0 +1,1 @@
+The provided Python script is a ROS 2 Node called the "Depth Controller" responsible for controlling the depth of a BlueRov2 underwater vehicle. It uses a Proportional-Integral-Derivative (PID) control algorithm to maintain the desired depth by adjusting the throttle.
