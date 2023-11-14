@@ -42,21 +42,6 @@ The Depth Controller Node publishes the following topics:
 
 The `/settings/depth/status` topic provides real-time status information about the Depth Controller Node. This information is published as a JSON-formatted string and includes key details about the current state of the depth controller. Here's an example of the JSON structure:
 
-# ROS2 Depth Controller Node 🚀
-
-...
-
-## Output Topics
-
-The Depth Controller Node publishes the following topics:
-
-- **/bluerov2/rc/throttle**: Throttle control (UInt16)
-- **/settings/depth/status**: Depth controller status (String)
-
-### Understanding the `/settings/depth/status` Topic
-
-The `/settings/depth/status` topic provides real-time status information about the Depth Controller Node. This information is published as a JSON-formatted string and includes key details about the current state of the depth controller. Here's an example of the JSON structure:
-
 ```json
 {
   "type": "depth_controller",
