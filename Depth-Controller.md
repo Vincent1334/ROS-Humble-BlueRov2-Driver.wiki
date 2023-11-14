@@ -26,17 +26,17 @@ These parameters can be adjusted by updating the corresponding values in the lau
 
 The Depth Controller Node subscribes to the following topics:
 
-- **/bluerov2/bar30**: Bar30 sensor data (absolute pressure, differential pressure, temperature)
-- **/settings/depth/set_depth**: Set the desired depth (Float64)
-- **/settings/depth/set_pid**: Set PID parameters (PID message)
-- **/settings/depth/set_enable**: Enable/disable the depth controller (Bool)
+- **/bluerov2/bar30**: Bar30 sensor data - `bluerov2_interfaces/Bar30`
+- **/settings/depth/set_depth**: Set the desired depth - `std_msgs/Float64`
+- **/settings/depth/set_pid**: Set PID parameters - `bluerov2_interfaces/PID`
+- **/settings/depth/set_enable**: Enable/disable the depth controller - `std_msgs/Bool`
 
 ## 📜 Output Topics 
 
 The Depth Controller Node publishes the following topics:
 
-- **/bluerov2/rc/throttle**: Throttle control (UInt16)
-- **/settings/depth/status**: Depth controller status (String)
+- **/bluerov2/rc/throttle**: Throttle control - `std_msgs/UInt16`
+- **/settings/depth/status**: Depth controller status - `std_msgs/String`
 
 ### Understanding the `/settings/depth/status` Topic
 
