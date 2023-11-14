@@ -38,6 +38,40 @@ The Depth Controller Node publishes the following topics:
 - **/bluerov2/rc/throttle**: Throttle control (UInt16)
 - **/settings/depth/status**: Depth controller status (String)
 
+### Understanding the `/settings/depth/status` Topic
+
+The `/settings/depth/status` topic provides real-time status information about the Depth Controller Node. This information is published as a JSON-formatted string and includes key details about the current state of the depth controller. Here's an example of the JSON structure:
+
+# ROS2 Depth Controller Node 🚀
+
+...
+
+## Output Topics
+
+The Depth Controller Node publishes the following topics:
+
+- **/bluerov2/rc/throttle**: Throttle control (UInt16)
+- **/settings/depth/status**: Depth controller status (String)
+
+### Understanding the `/settings/depth/status` Topic
+
+The `/settings/depth/status` topic provides real-time status information about the Depth Controller Node. This information is published as a JSON-formatted string and includes key details about the current state of the depth controller. Here's an example of the JSON structure:
+
+```json
+{
+  "type": "depth_controller",
+  "enable": true,
+  "kp": 600,
+  "ki": 100,
+  "kd": 50,
+  "pwm_max": 1900,
+  "pwm_neutral": 1500,
+  "depth_desired": 0
+}
+```
+> [!WARNING]  
+> This topic is read-only.
+
 ## ⚠️ Important Note 
 
 The Depth Controller Node **requires** the BlueRov2 Controller Node to be running. Make sure to start the BlueRov2 Controller Node before using the Depth Controller Node.
