@@ -1,3 +1,4 @@
+# ⚙️ Controller node
 The Controller Node serves as the fundamental link between our ROS nodes and the BlueRov, managing all topics necessary for controlling the ROV and querying sensor data.
 
 In order for the BlueRov to respond to your code, it is crucial that this node is started first. Therefore, it is recommended to include it at the beginning of your launch file.
