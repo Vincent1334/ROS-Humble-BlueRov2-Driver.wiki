@@ -1,4 +1,4 @@
-# Depth Controller Node 🌊
+# 🌊 Depth controller node 
 
 ## Overview
 The depth_controller Node is designed for controlling the depth of a BlueRov2 underwater vehicle. This node uses a PID controller to adjust the throttle and maintain the desired depth.
